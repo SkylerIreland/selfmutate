@@ -1,6 +1,6 @@
 # Written by make.py. The first rule is why nothing on this site can load or call anybody else.
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-CaKHV+QzpTPhBoJrU9ErqVz66aBtiHZeqS0jgWHv4L0=' 'sha256-hbzwMiioumtrGe1JaNvrM8FqxdSOiPqCLtxOP3kyDCI=' 'sha256-n9r7M/EvEquT2sa0hEplHg3YCFfce5vKal4TlNRI3K4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; frame-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-S1b7LiCe2EEwH508NPAYUQ04HRY2hJjxTCWjOaZnBRs=' 'sha256-qoMp2lDakv1MvNrH67JcdkcOrFq0xkCh/vAToSpRewA=' 'sha256-sP9PDMFCm5zk97+CJrO1Gf49duUQn7d/CEdgqp3qQhE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; frame-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
